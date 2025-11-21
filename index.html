@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical Hacking – Full Professional Guide</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #030b17, #0a1a33, #102b50, #051124);
+            background-attachment: fixed;
+            color: white;
+            padding: 20px;
+            line-height: 1.7;
+        }
+        h1, h2, h3 { text-align: center; }
+
+        .section {
+            background: rgba(255,255,255,0.07);
+            padding: 30px;
+            margin: 35px auto;
+            border-radius: 18px;
+            max-width: 1000px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.5);
+            backdrop-filter: blur(4px);
+        }
+
+        .title {
+            font-size: 40px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #4eb4ff, #8fd4ff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .link-box {
+            background: rgba(0,0,0,0.55);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .link-box:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 12px #4eb4ff;
+        }
+
+        a { color: #4eb4ff; font-weight: bold; font-size: 17px; }
+        a:hover { color: #8fd4ff; }
+    </style>
+</head>
+<body>
+
+<h1 class="title">ETHICAL HACKING – FULL EXTENDED GUIDE</h1>
+<p style="text-align:center; font-size:18px;">هذا أكبر شرح شامل لكل المجالات القوية فمجال الهاك الأخلاقي + روابط خارجية لكل شرح باش توسّع المعرفة ديالك.</p>
+
+<!-- =========================== -->
+<!--      1. RECONNAISSANCE      -->
+<!-- =========================== -->
+<div class="section">
+    <h2>1. Reconnaissance (مرحلة الاستطلاع)</h2>
+    <p>
+        هذه المرحلة هي الأساس ديال أي اختبار اختراق ناجح. الهدف منها هو جمع أكبر قدر من المعلومات على الهدف بلا ما يتم أي تفاعل مباشر. كنبحثو على الدومينات، الإصدارات، التقنيات المستعملة، والخدمات اللي شغالة.
+        كلما زادت المعلومات اللي عندك، كلما كان الاختبار دقيق وقوي.
+        الأدوات المعروفة: Shodan – Maltego – theHarvester – Recon-ng – SpiderFoot.
+    </p>
+
+    <div class="link-box">
+        <p>🔗 موقع متخصص في Recon:</p>
+        <a target="_blank" href="https://www.google.com/search?q=reconnaissance+cyber+security">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--      2. FOOTPRINTING        -->
+<!-- =========================== -->
+<div class="section">
+    <h2>2. Footprinting (جمع المعلومات التقنية)</h2>
+    <p>
+        كنمشيو لمرحلة أعمق: كنطلّعو على DNS records, email leaks, server banners, subdomains، أسماء الموظفين، والـ metadata. هاد المعلومات كتعاون في بناء صورة واضحة على الهدف.
+    </p>
+
+    <div class="link-box">
+        <p>🔗 مصدر Footprinting:</p>
+        <a target="_blank" href="https://www.google.com/search?q=footprinting+ethical+hacking">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     3. SOCIAL ENGINEERING   -->
+<!-- =========================== -->
+<div class="section">
+    <h2>3. Social Engineering (الهندسة الاجتماعية)</h2>
+    <p>
+        الهندسة الاجتماعية تعتمد على استغلال الأخطاء البشرية. الهاكر كيقدر يخدع المستخدمين باش يعطيو معلومات حساسة.
+        أمثلة: phishing calls, fake emails, fake login pages.
+        كيلعبو دور كبير في اختبارات الحماية لأن الإنسان هو الحلقة الأضعف.
+    </p>
+
+    <div class="link-box">
+        <p>🔗 أساليب Social Engineering:</p>
+        <a target="_blank" href="https://www.google.com/search?q=social+engineering+attacks">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--         4. PHISHING         -->
+<!-- =========================== -->
+<div class="section">
+    <h2>4. Phishing (التصيّد)</h2>
+    <p>
+        واحد من أخطر الهجمات المنتشرة. كيتم فيه انتحال مواقع مشهورة لتحصيل كلمات السر.
+        الحماية كتجي من التحقق من الروابط، 2FA، والوعي الأمني.
+    </p>
+
+    <div class="link-box">
+        <p>🔗 شرح Phishing مفصل:</p>
+        <a target="_blank" href="https://www.google.com/search?q=what+is+phishing">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     5. BRUTE FORCE ATTACKS -->
+<!-- =========================== -->
+<div class="section">
+    <h2>5. Brute Force Attacks</h2>
+    <p>
+        هاد الهجوم كيستعمل التجريب المتكرر لتخمين كلمات المرور. الأدوات المشهورة: Hydra، Medusa، John the Ripper.
+    </p>
+
+    <div class="link-box">
+        <p>🔗 Brute Force معلومات موسعة:</p>
+        <a target="_blank" href="https://www.google.com/search?q=brute+force+attack">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     6. CRYPTOGRAPHY        -->
+<!-- =========================== -->
+<div class="section">
+    <h2>6. Cryptography (التشفير)</h2>
+    <p>
+        التشفير كيحمي البيانات من السرقة. عندنا Hashing, AES, RSA, ECC.
+        أي نظام قوي خاص يكون فيه تشفير قوي.
+    </p>
+    <div class="link-box">
+        <p>🔗 تعلم Cryptography:</p>
+        <a target="_blank" href="https://www.google.com/search?q=cryptography+basics">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--       7. WIFI SECURITY     -->
+<!-- =========================== -->
+<div class="section">
+    <h2>7. Wi-Fi Security</h2>
+    <p>
+        تعلم حماية شبكات Wi-Fi ضد هجمات: Packet Sniffing, Evil Twin, Deauth.
+        الأدوات: aircrack-ng، bettercap.
+    </p>
+    <div class="link-box">
+        <p>🔗 تعلم Wi-Fi Security:</p>
+        <a target="_blank" href="https://www.google.com/search?q=wifi+security">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     8. MALWARE ANALYSIS    -->
+<!-- =========================== -->
+<div class="section">
+    <h2>8. Malware Analysis</h2>
+    <p>
+        دراسة الفيروسات والبرمجيات الخبيثة ضرورية للحماية. كنحللو ملفات EXE مشبوهة، نسجلو سلوكها، ونعرفو الغرض ديالها.
+    </p>
+    <div class="link-box">
+        <p>🔗 Malware Analysis متقدم:</p>
+        <a target="_blank" href="https://www.google.com/search?q=malware+analysis+basics">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     9. LINUX FOR HACKERS   -->
+<!-- =========================== -->
+<div class="section">
+    <h2>9. Linux for Hackers</h2>
+    <p>
+        أهم أوامر Linux:
+        ifconfig – nmap – netstat – dig – host – whois – sqlmap.
+    </p>
+    <div class="link-box">
+        <p>🔗 جميع أوامر Linux:</p>
+        <a target="_blank" href="https://www.google.com/search?q=linux+commands+for+hackers">اضغط هنا</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--     10. VULNERABILITIES    -->
+<!-- =========================== -->
+<div class="section">
+    <h2>10. Vulnerabilities (الثغرات)</h2>
+    <p>أهم الثغرات:
+        SQL Injection – XSS – CSRF – RCE – LFI – RFI.
+    </p>
+    <div class="link-box">
+        <p>🔗 شرح الثغرات كامل:</p>
+        <a target="_blank" href="https://www.google.com/search?q=web+vulnerabilities+list">اضغط هنا</a>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:55px;">الموقع ولى مزوّق ومعمّر بجميع الشروحات ❤️</h2>
+<p style="text-align:center;">إيلا بغيتي نزيد صور – زر قائمة – Footer – تأثيرات – فيديوهات… غير قولياً 💙</p>
+
+    
+    <section>
+        <h2 class="section-title">🔧 Kali Tools (أدوات كالي لينكس)</h2>
+        <div class="card">
+            <h3>أهم الأدوات واستعمالاتها</h3>
+            <p>
+                Kali Linux كيجي فيه أكثر من 600 أداة للاختبارات الأمنية:
+                <br>- Nmap
+                <br>- Burp Suite
+                <br>- Metasploit
+                <br>- Wireshark
+                <br>- Aircrack-ng
+            </p>
+            <a class="button" target="_blank" href="https://www.google.com/search?q=kali+linux+tools+list">🔗 جميع أدوات Kali Linux</a>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">🎯 أنواع الهجمات</h2>
+        <div class="card">
+            <p>
+                - هجمات الشبكات: MITM / ARP spoofing
+                <br>- هجمات الويب: SQLi / XSS / CSRF
+                <br>- هجمات كلمات السر: Brute force
+                <br>- الهندسة الاجتماعية: phishing
+            </p>
+            <a class="button" target="_blank" href="https://www.google.com/search?q=types+of+cyber+attacks">🔗 أنواع الهجمات</a>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">🎥 فيديوهات تعليمية</h2>
+        <div class="card">
+            <ul>
+                <li><a target="_blank" href="https://www.youtube.com/results?search_query=ethical+hacking+for+beginners">📌 دورة للمبتدئين</a></li>
+                <li><a target="_blank" href="https://www.youtube.com/results?search_query=kali+linux+full+course">📌 Kali Linux</a></li>
+                <li><a target="_blank" href="https://www.youtube.com/results?search_query=web+hacking+basics">📌 هجمات الويب</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">✨ Animations</h2>
+        <style>
+            .fade-in { animation: fadeIn 1.5s ease-in-out; }
+            @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        </style>
+        <div class="card fade-in">
+            <p>تمت إضافة أنيميشن احترافي للموقع.</p>
+        </div>
+    </section>
+
+</body>
+</html>
